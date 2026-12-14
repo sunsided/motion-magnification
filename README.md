@@ -30,4 +30,22 @@ The program uses a complex steerable pyramid and amplifies its local phase, as i
 [Phase-Based Video Motion Processing](https://people.csail.mit.edu/nwadhwa/phase-video/)
 (SIGGRAPH 2013). The pump room is a simulation, with sensor noise and 8-bit rounding.
 
-The font is Barlow Condensed, with the license in `assets/BarlowCondensed-OFL.txt`.
+## License
+
+Copyright © 2026 Markus Mayer. The code is available under the [EUPL-1.2](LICENSE).
+
+The font is Barlow Condensed. It has its own license, the SIL Open Font License 1.1, in
+`assets/BarlowCondensed-OFL.txt`.
+
+The EUPL does not give you rights to patents of other parties. Motion amplification is the subject
+of patents, for example:
+
+- [US 9,324,005](https://patents.google.com/patent/US9324005B2) of the Massachusetts Institute of
+  Technology, for the method.
+- [US 10,643,659](https://patents.google.com/patent/US10643659B1) and
+  [US 10,853,930](https://patents.google.com/patent/US10853930B2) of RDI Technologies, for the
+  display and the analysis of machine vibrations.
+
+This list is not complete. Make sure that you have the necessary rights before commercial use.
+RDI Technologies uses "Motion Amplification" as a trademark. This project has no connection to that
+company.

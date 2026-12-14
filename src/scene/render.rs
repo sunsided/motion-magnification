@@ -3,7 +3,7 @@
 use glam::{Vec2, Vec3, vec2, vec3};
 
 use super::geometry::{Material, Part, dial_print, surface};
-use crate::num::real;
+use crate::num::{real, scramble};
 
 /// Position of the camera in meters.
 const CAMERA: Vec3 = vec3(-0.5, 1.95, -7.6);
@@ -239,10 +239,16 @@ fn noise(p: Vec3) -> f32 {
 
 /// Random value from 0 to 1 for an integer cell.
 fn hash(cell: Vec3) -> f32 {
-    let q = (cell * 0.1031).fract_gl();
-    let q = q + q.dot(vec3(q.y, q.z, q.x) + 33.33);
+    let bits = cell
+        .as_ivec3()
+        .to_array()
+        .into_iter()
+        .fold(1, |seed, axis| {
+            scramble(seed ^ u64::from(axis.cast_unsigned()))
+        });
+    let [first, second, ..] = bits.to_le_bytes();
 
-    ((q.x + q.y) * q.z).fract_gl()
+    f32::from(u16::from_le_bytes([first, second])) / f32::from(u16::MAX)
 }
 
 /// Adds the floored fraction to `f32`. [`f32::fract`] gives negative values below zero.

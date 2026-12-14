@@ -3,6 +3,7 @@ name = "motion-amplification"
 version = "0.1.0"
 edition = "2024"
 description = "Makes invisible sub-pixel vibrations visible with phase-based motion amplification"
+license = "EUPL-1.2"
 publish = false
 
 [dependencies]

@@ -15,7 +15,7 @@ use rayon::prelude::*;
 
 use crate::amplify::Passband;
 use crate::frame::Frame;
-use crate::num::{index, real, sample};
+use crate::num::{index, real, sample, scramble};
 use geometry::{GAUGE_CENTER, MOTOR_CENTER, Part, RISER_X, WHEEL_CENTER};
 use render::{Camera, Hit};
 
@@ -289,11 +289,7 @@ fn gaussian(time: usize, pixel: usize) -> f32 {
     /// Standard deviation of the number of set bits in 64 random bits.
     const DEVIATION: f32 = 4.0;
 
-    // Steps of the `SplitMix64` generator.
-    let mut bits = ((time as u64) << 32 | pixel as u64).wrapping_mul(0x9E37_79B9_7F4A_7C15);
-    bits = (bits ^ (bits >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
-    bits = (bits ^ (bits >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
-    bits ^= bits >> 31;
+    let bits = scramble((time as u64) << 32 | pixel as u64);
 
     (real(bits.count_ones() as usize) - 32.0) / DEVIATION
 }
