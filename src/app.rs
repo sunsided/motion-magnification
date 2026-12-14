@@ -106,7 +106,7 @@ impl App {
     /// Title, playback information and the pause button.
     fn header(&mut self, ui: &mut Ui) {
         ui.horizontal(|ui| {
-            ui.heading("Motion amplification");
+            ui.heading("Motion magnification");
             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
                 let label = if self.controls.is_playing {
                     "Pause"

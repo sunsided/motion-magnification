@@ -21,7 +21,7 @@ use eframe::egui::ViewportBuilder;
 use player::Input;
 
 /// Help text for incorrect arguments.
-const USAGE: &str = "Usage: motion-amplification [VIDEO CAMERA_FPS]";
+const USAGE: &str = "Usage: motion-magnification [VIDEO CAMERA_FPS]";
 
 /// Reads the command line and loads the video.
 ///
@@ -62,7 +62,7 @@ fn run() -> Result<(), Box<dyn Error>> {
     };
 
     eframe::run_native(
-        "Motion amplification",
+        "Motion magnification",
         options,
         Box::new(|creation| Ok(Box::new(app::App::new(creation, input)))),
     )?;

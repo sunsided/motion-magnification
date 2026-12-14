@@ -1,4 +1,4 @@
-//! Phase-based motion amplification.
+//! Phase-based motion magnification.
 //!
 //! The method is from Wadhwa et al., "Phase-Based Video Motion Processing", SIGGRAPH 2013.
 //! A small motion changes the local phase of the image. The amplifier isolates that change in

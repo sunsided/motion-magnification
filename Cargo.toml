@@ -1,8 +1,8 @@
 [package]
-name = "motion-amplification"
+name = "motion-magnification"
 version = "0.1.0"
 edition = "2024"
-description = "Makes invisible sub-pixel vibrations visible with phase-based motion amplification"
+description = "Makes invisible sub-pixel vibrations visible with phase-based motion magnification"
 license = "EUPL-1.2"
 publish = false
 

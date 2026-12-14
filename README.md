@@ -1,4 +1,4 @@
-# Motion amplification
+# Motion magnification
 
 ![The program shows a pump room. Left of the orange line, the camera video seems to stand still. On the right side, the amplified pipes, pump and motor shake.](assets/demo.webp)
 
@@ -37,15 +37,23 @@ Copyright © 2026 Markus Mayer. The code is available under the [EUPL-1.2](LICEN
 The font is Barlow Condensed. It has its own license, the SIL Open Font License 1.1, in
 `assets/BarlowCondensed-OFL.txt`.
 
-The EUPL does not give you rights to patents of other parties. Motion amplification is the subject
-of patents, for example:
+## Patents
 
-- [US 9,324,005](https://patents.google.com/patent/US9324005B2) of the Massachusetts Institute of
-  Technology, for the method.
-- [US 10,643,659](https://patents.google.com/patent/US10643659B1) and
-  [US 10,853,930](https://patents.google.com/patent/US10853930B2) of RDI Technologies, for the
-  display and the analysis of machine vibrations.
+**This project is for research purposes only.** It is not a product, and it is not for use in
+production.
 
-This list is not complete. Make sure that you have the necessary rights before commercial use.
-RDI Technologies uses "Motion Amplification" as a trademark. This project has no connection to that
-company.
+The method and parts of the user interface are the subject of active patents. These United States
+patents are the most relevant ones that a short search found:
+
+| Patent | Owner | Subject |
+|---|---|---|
+| [US 9,324,005](https://patents.google.com/patent/US9324005B2) | MIT | Magnification of motion in a transform domain |
+| [US 10,217,218](https://patents.google.com/patent/US10217218B2) | MIT | Magnification of motion in a transform domain |
+| [US 9,805,475](https://patents.google.com/patent/US9805475B2) | MIT | Magnification of small changes after a temporal band-pass filter |
+| [US 9,811,901](https://patents.google.com/patent/US9811901B2) | MIT | Magnification of small changes after a temporal band-pass filter |
+| [US 10,643,659](https://patents.google.com/patent/US10643659B1) | RDI Technologies | Display of a motion trace or a spectrum next to the magnified video |
+| [US 10,853,930](https://patents.google.com/patent/US10853930B2) | RDI Technologies | Selection of frequencies in a spectrum to isolate the motion of a machine |
+
+This list is from December 2026 and is not complete. The EUPL does not give you rights to patents
+of other parties. Before you use this project for other purposes, make sure that you have the
+necessary rights. This section is information, not legal advice. It does not change the license.
