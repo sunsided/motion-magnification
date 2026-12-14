@@ -1,5 +1,7 @@
 # Motion amplification
 
+![The program shows a pump room. Left of the orange line, the camera video seems to stand still. On the right side, the amplified pipes, pump and motor shake.](assets/demo.webp)
+
 Makes invisible vibrations visible. The example shows an old pump room in black and white. The
 machine seems to stand still, but it vibrates by about a tenth of a pixel. The program isolates
 that motion and amplifies it up to 60 times.
